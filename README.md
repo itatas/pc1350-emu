@@ -117,7 +117,7 @@ Display メニューで、表示方式と大きさを選べます。
 
 - 無料でお使いいただけます。再配布はご遠慮ください。
 - 使用によって生じたいかなる損害についても、責任を負いかねます。
-- ROM は SHARP の著作物です。ROM の配布はしないでください。
+- ROM は SHARP の著作物です。ROM の配布はしないでください。（ROMの同梱はしておりません）
 
 ## 謝辞
 
@@ -126,5 +126,5 @@ Display メニューで、表示方式と大きさを選べます。
 
 ## Third-Party Licenses
 
-VolumeBar は [Sparkle](https://sparkle-project.org)（MIT License）を使用しています。<br />
+このアプリは [Sparkle](https://sparkle-project.org)（MIT License）を使用しています。<br />
 ライセンス全文は [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) を参照してください。
