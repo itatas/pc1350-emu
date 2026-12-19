@@ -1,5 +1,10 @@
 # PC-1350 Emulator for macOS v0.1.18
 
+<p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-v.0.1.18-blue">
+  <img alt="macOS 14+" src="https://img.shields.io/badge/macOS-12%2B-000000?logo=apple&logoColor=white">
+</p>
+
 SHARP のポケットコンピュータ PC-1350 の、macOS 用エミュレータです。<br />
 コマンドラインから起動するCli版とApplicationフォルダに入れて起動するアプリタイプと２種類あります。
 
